@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>새싹반 자료실</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌱 새싹반 홈페이지</h1>
+    <button id="hamburger">☰</button>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">홈</a></li>
+        <li class="item"><a href="#" id="menuBtn">수업안 ▾</a>
+          <ul class="dropdown" id="dropdown">
+            <li><a href="#">국어</a></li>
+            <li><a href="#">과학</a></li>
+            <li><a href="#">미술</a></li>
+          </ul>
+        </li>
+        <li><a href="data.html">자료실</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <div class="main">
+      <h2>자료실 홈페이지입니다</h2>
+
+      <h2>사진 갤러리</h2>
+      <img id="bigPhoto" src="photo1.svg" alt="큰 사진">
+      <p class="gallery">
+        <img class="thumb" src="photo1.svg" alt="과학">
+        <img class="thumb" src="photo2.svg" alt="미술">
+        <img class="thumb" src="photo3.svg" alt="체육">
+      </p>
+    </div>
+  </div>
+
+  <footer>© 2026 새싹반</footer>
+
+  <script src="data.js"></script>
+
+  <!--
+  공부할 내용 :
+   이 페이지의 자바스크립트 data.js 는 완성되어 있습니다 (햄버거 메뉴, 사진 갤러리).
+   고치지 말고 읽기만 합니다.
+   큰 사진은 #bigPhoto, 작은 사진은 .thumb 3장입니다.
+   사진의 주소는 요소.src 로 읽고 바꿀 수 있습니다.
+  -->
+</body>
+</html>
